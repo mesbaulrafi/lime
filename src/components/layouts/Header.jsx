@@ -5,8 +5,7 @@ import Logo from '/src/assets/logo.png'
 import UsFlag from '/src/assets/usFlag.png'
 import Button from '../Button'
 import { Link } from 'react-router-dom'
-import { IoMdMenu } from "react-icons/io"
-import { IoMdClose } from "react-icons/io"
+import { IoMdMenu, IoMdClose } from "react-icons/io"
 
 const navLinks = [
   { label: "Home", path: "/" },
@@ -14,7 +13,7 @@ const navLinks = [
   { label: "Why Lime", path: "/why-lime" },
   { label: "Vehicles", path: "/vehicles" },
   { label: "Advertise", path: "/advertise" },
-  { label: "Blog", path: "/blog" },
+  { label: "Blog", path: "#blog" }, // এখানে #blog দেওয়া হয়েছে
   { label: "Help", path: "/help" },
 ]
 
@@ -29,6 +28,18 @@ const Header = () => {
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
+
+  // স্মুথ স্ক্রল ফাংশন
+  const handleScrollToSection = (e, path) => {
+    if (path.startsWith('#')) {
+      e.preventDefault()
+      const element = document.querySelector(path)
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' })
+      }
+      setMenuOpen(false)
+    }
+  }
 
   return (
     <div className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'bg-[#213724b1] shadow-lg backdrop-blur-sm' : 'bg-transparent'}`}>
@@ -47,12 +58,22 @@ const Header = () => {
           <ul className='hidden lg:flex items-center gap-x-7 text-sm'>
             {navLinks.map((link) => (
               <li key={link.label}>
-                <Link
-                  to={link.path}
-                  className='hover:opacity-70 transition-opacity duration-300 cursor-pointer text-white'
-                >
-                  {link.label}
-                </Link>
+                {link.path.startsWith('#') ? (
+                  <a
+                    href={link.path}
+                    onClick={(e) => handleScrollToSection(e, link.path)}
+                    className='hover:opacity-70 transition-opacity duration-300 cursor-pointer text-white'
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    to={link.path}
+                    className='hover:opacity-70 transition-opacity duration-300 cursor-pointer text-white'
+                  >
+                    {link.label}
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
@@ -81,13 +102,23 @@ const Header = () => {
             <ul className='flex flex-col gap-y-4 text-sm pt-3'>
               {navLinks.map((link) => (
                 <li key={link.label} className='border-b border-white/10 pb-3'>
-                  <Link
-                    to={link.path}
-                    onClick={() => setMenuOpen(false)}
-                    className='hover:opacity-70 transition-opacity cursor-pointer text-white block'
-                  >
-                    {link.label}
-                  </Link>
+                  {link.path.startsWith('#') ? (
+                    <a
+                      href={link.path}
+                      onClick={(e) => handleScrollToSection(e, link.path)}
+                      className='hover:opacity-70 transition-opacity cursor-pointer text-white block'
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link
+                      to={link.path}
+                      onClick={() => setMenuOpen(false)}
+                      className='hover:opacity-70 transition-opacity cursor-pointer text-white block'
+                    >
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

@@ -31,7 +31,7 @@ const blogPosts = [
 
 const Blog = () => {
   return (
-    <section className="bg-[#1a1a1a] py-20">
+    <section id="blog" className="bg-[#1a1a1a] py-20">
       <Conteinar>
         {/* Header */}
         <div className="text-center mb-14">
@@ -84,7 +84,7 @@ const Blog = () => {
 
         {/* View More Button */}
         <div className="text-center mt-14">
-          <Button btnText={'View More'}/>
+          <Button btnText={'View More'} />
         </div>
       </Conteinar>
     </section>
