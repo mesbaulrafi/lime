@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Conteinar from "../Conteinar";
+import Container from "../Container";
 import Button from "../Button";
 
 const helpTopics = [
@@ -29,7 +29,7 @@ const Help = () => {
     <div className="bg-white">
       <section className="relative overflow-hidden bg-[#1a1a1a] pt-40 pb-24">
         <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#00d64e] opacity-15 blur-3xl pointer-events-none" />
-        <Conteinar className="relative z-10">
+        <Container className="relative z-10">
           <p className="text-[#00d64f] font-semibold text-sm tracking-widest uppercase mb-3">
             Help Center
           </p>
@@ -45,11 +45,11 @@ const Help = () => {
               <Button btnText="Get the Lime App" />
             </Link>
           </div>
-        </Conteinar>
+        </Container>
       </section>
 
       <section className="py-20">
-        <Conteinar>
+        <Container>
           <div className="grid md:grid-cols-3 gap-8">
             {helpTopics.map((topic) => (
               <div
@@ -73,7 +73,7 @@ const Help = () => {
               </div>
             ))}
           </div>
-        </Conteinar>
+        </Container>
       </section>
     </div>
   );

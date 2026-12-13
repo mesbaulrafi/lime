@@ -1,16 +1,13 @@
 import React from "react";
-import Images from "../Images";
-import BennerImg from "/src/assets/bennerImg.png";
-import Conteinar from "../Conteinar";
+import Container from "../Container";
 import { Link } from "react-router-dom";
 import Button from "../Button";
-import Flex from "../Flex";
 
-const Benner = () => {
+const Banner = () => {
   return (
     <div className="">
       <div className="bg-[url('/src/assets/bennerImg.png')] pt-[360px] pb-[190px] bg-cover bg-center bg-no-repeat">
-        <Conteinar>
+        <Container>
           <div className="">
             <h2 className="text-white text-[72px] text-center pb-15">
               Ride Green
@@ -24,10 +21,10 @@ const Benner = () => {
               </Link>
             </div>
           </div>
-        </Conteinar>
+        </Container>
       </div>
     </div>
   );
 };
 
-export default Benner;
+export default Banner;

@@ -1,5 +1,5 @@
 import React from 'react'
-import Conteinar from '../Conteinar'
+import Container from '../Container'
 import Button from '../Button'
 
 
@@ -75,7 +75,7 @@ const Hero = () => (
     <div className="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-[#00d64e] opacity-20 blur-3xl pointer-events-none" />
     <div className="absolute bottom-0 right-0 w-72 h-72 rounded-full bg-[#00d64e] opacity-10 blur-2xl pointer-events-none" />
 
-    <Conteinar className="relative z-10 py-24">
+    <Container className="relative z-10 py-24">
       <p className="text-[#00d64f] font-semibold text-sm tracking-widest uppercase mb-3">About Lime</p>
       <h1 className="text-white font-extrabold text-5xl sm:text-6xl leading-tight max-w-2xl">
         Moving cities <br />
@@ -85,13 +85,13 @@ const Hero = () => (
         Lime builds technology-powered transportation solutions that are shared, affordable, and emissions-free — so everyone can move freely while the planet breathes easier.
       </p>
       <Button btnText={'Our Mission ↓'} className={'mt-5'}/>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const Stats = () => (
   <section className="bg-[#555] py-14">
-    <Conteinar>
+    <Container>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
         {stats.map((s) => (
           <div key={s.label}>
@@ -100,13 +100,13 @@ const Stats = () => (
           </div>
         ))}
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const Mission = () => (
   <section id="mission" className="py-24 bg-white">
-    <Conteinar>
+    <Container>
       <div className="grid lg:grid-cols-2 gap-16 items-center">
         {/* Text */}
         <div>
@@ -136,13 +136,13 @@ const Mission = () => (
           </div>
         </div>
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const Values = () => (
   <section className="py-24 bg-gray-50">
-    <Conteinar>
+    <Container>
       <div className="text-center mb-14">
         <p className="text-[#00d64f] font-semibold text-sm tracking-widest uppercase mb-2">Why Lime</p>
         <h2 className="text-gray-900 font-extrabold text-4xl">Our Core Principles</h2>
@@ -161,13 +161,13 @@ const Values = () => (
           </div>
         ))}
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const Timeline = () => (
   <section className="py-24 bg-white">
-    <Conteinar>
+    <Container>
       <div className="text-center mb-14">
         <p className="text-[#00d64f] font-semibold text-sm tracking-widest uppercase mb-2">Our Journey</p>
         <h2 className="text-gray-900 font-extrabold text-4xl">How We Got Here</h2>
@@ -193,13 +193,13 @@ const Timeline = () => (
           ))}
         </div>
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const Team = () => (
   <section className="py-24 bg-gray-950">
-    <Conteinar>
+    <Container>
       <div className="text-center mb-14">
         <p className="text-[#00d64f] font-semibold text-sm tracking-widest uppercase mb-2">Leadership</p>
         <h2 className="text-white font-extrabold text-4xl">Meet the Team</h2>
@@ -218,13 +218,13 @@ const Team = () => (
           </div>
         ))}
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 
 const CTA = () => (
   <section className="py-24 bg-[#00d64f]">
-    <Conteinar>
+    <Container>
       <div className="text-center max-w-2xl mx-auto">
         <h2 className="text-black font-extrabold text-4xl sm:text-5xl mb-6 leading-tight">
           Ready to ride green?
@@ -247,7 +247,7 @@ const CTA = () => (
           </a>
         </div>
       </div>
-    </Conteinar>
+    </Container>
   </section>
 )
 

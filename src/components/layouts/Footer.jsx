@@ -1,11 +1,11 @@
 import React from "react";
-import Conteinar from "../Conteinar";
+import Container from "../Container";
 import Images from "../Images";
 import FooterLogo from "/src/assets/footerLogo.png";
 import { Link } from "react-router-dom";
 import Twitter from "/src/assets/twitter.png";
 import Facebook from "/src/assets/facebook.png";
-import Linkend from "/src/assets/linkedin.png";
+import LinkedIn from "/src/assets/linkedin.png";
 import Youtube from "/src/assets/youtube.png";
 import Instagram from "/src/assets/instagram.png";
 
@@ -13,7 +13,7 @@ const Footer = () => {
   return (
     <>
       <footer className="bg-black text-white">
-        <Conteinar>
+        <Container>
           {/* Main Footer Content */}
           <div className="pt-12 md:pt-20 pb-16 md:pb-[130px] flex flex-col md:flex-row md:justify-between gap-10 md:gap-0">
             {/* Footer Logo */}
@@ -87,7 +87,7 @@ const Footer = () => {
                   <Images imgSrc={Facebook} />
                 </a>
                 <a href="">
-                  <Images imgSrc={Linkend} />
+                  <Images imgSrc={LinkedIn} />
                 </a>
                 <a href="">
                   <Images imgSrc={Youtube} />
@@ -113,7 +113,7 @@ const Footer = () => {
               <li className="underline md:mr-10">Imprint</li>
             </ul>
           </div>
-        </Conteinar>
+        </Container>
       </footer>
     </>
   );

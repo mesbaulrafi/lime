@@ -1,5 +1,5 @@
 import React from "react";
-import Conteinar from "../Conteinar";
+import Container from "../Container";
 import Button from "../Button";
 import Blog1Img from "../../assets/blog1.png";
 import Blog2Img from "../../assets/blog2.png";
@@ -35,7 +35,7 @@ const blogPosts = [
 const Blog = () => {
   return (
     <section id="blog" className="bg-[#1a1a1a] py-20 scroll-mt-20">
-      <Conteinar>
+      <Container>
         {/* Header */}
         <div className="text-center mb-14">
           <p className="text-[#4ade4a] text-sm font-semibold tracking-wide mb-2">
@@ -89,7 +89,7 @@ const Blog = () => {
         <div className="text-center mt-14">
           <Button btnText={'View More'} />
         </div>
-      </Conteinar>
+      </Container>
     </section>
   );
 };

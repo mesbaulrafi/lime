@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import Header from '../layouts/Header'
-import Benner from '../layouts/Benner'
+import Banner from '../layouts/Banner'
 import Vehicles from '../layouts/Vehicles'
 import TheApp from '../layouts/TheApp'
 import Locations from '../layouts/Locations'
@@ -23,7 +22,7 @@ const Home = () => {
 
   return (
    <>
-   <Benner/>
+   <Banner/>
    <Vehicles/>
    <TheApp/>
    <Locations/>

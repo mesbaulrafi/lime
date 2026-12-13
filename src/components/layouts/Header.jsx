@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import Conteinar from '../Conteinar'
+import Container from '../Container'
 import Images from '../Images'
 import Logo from '/src/assets/logo.png'
 import UsFlag from '/src/assets/usFlag.png'
@@ -49,7 +49,7 @@ const Header = () => {
 
   return (
     <div className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'bg-[#213724b1] shadow-lg backdrop-blur-sm' : 'bg-transparent'}`}>
-      <Conteinar>
+      <Container>
         <div className='flex items-center justify-between py-[15px]'>
 
           {/* Left: Logo + Flag */}
@@ -134,7 +134,7 @@ const Header = () => {
           </div>
         )}
 
-      </Conteinar>
+      </Container>
     </div>
   )
 }

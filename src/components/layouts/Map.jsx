@@ -1,5 +1,5 @@
 import React from 'react'
-import Conteinar from '../Conteinar'
+import Container from '../Container'
 import Images from '../Images'
 import MapImg from '/src/assets/map.png'
 import AppStor from '/src/assets/appstor.png'
@@ -8,7 +8,7 @@ import PlayStor from '/src/assets/playstor.png'
 const Map = () => {
   return (
     <section id="download" className="py-25 bg-[#1A1A1A] scroll-mt-20">
-      <Conteinar>
+      <Container>
         <div className="lg:flex justify-around">
           {/* Map */}
           <div className="">
@@ -23,7 +23,7 @@ const Map = () => {
             </div>
           </div>
         </div>
-      </Conteinar>
+      </Container>
     </section>
   )
 }

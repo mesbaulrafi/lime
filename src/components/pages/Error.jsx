@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import Conteinar from '../Conteinar'
+import Container from '../Container'
 
 const popularLinks = [
   { label: 'Home', path: '/' },
@@ -17,7 +17,7 @@ const Error = () => {
       <div className="absolute -top-16 -left-16 w-72 h-72 rounded-full bg-[#00c851] opacity-[0.07] blur-3xl pointer-events-none" />
       <div className="absolute -bottom-10 -right-10 w-52 h-52 rounded-full bg-[#00c851] opacity-[0.05] blur-2xl pointer-events-none" />
 
-      <Conteinar>
+      <Container>
         <div className="relative z-10 flex flex-col items-center text-center py-24 max-w-lg mx-auto">
 
           {/* Logo */}
@@ -71,7 +71,7 @@ const Error = () => {
           </div>
 
         </div>
-      </Conteinar>
+      </Container>
     </div>
   )
 }
