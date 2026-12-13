@@ -5,7 +5,7 @@ import Conteinar from '../Conteinar'
 const popularLinks = [
   { label: 'Home', path: '/' },
   { label: 'About us', path: '/about' },
-  { label: 'Vehicles', path: '/vehicles' },
+  { label: 'Vehicles', path: '/#vehicles' },
   { label: 'Help', path: '/help' },
 ]
 

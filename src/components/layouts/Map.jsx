@@ -15,7 +15,7 @@ const Map = () => {
             <Images imgSrc={MapImg} />
           </div>
           {/* Play Stor */}
-          <div className="pt-85">
+          <div className="pt-10 lg:pt-85">
             <h4 className='font-poppins text-[40px] text-white'>Download the App</h4>
             <div className="lg:flex py-10">
               <Images imgSrc={AppStor} className={'w-[150px] h-[70px] pb-5'} />

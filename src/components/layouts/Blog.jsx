@@ -34,7 +34,7 @@ const blogPosts = [
 
 const Blog = () => {
   return (
-    <section id="blog" className="bg-[#1a1a1a] py-20">
+    <section id="blog" className="bg-[#1a1a1a] py-20 scroll-mt-20">
       <Conteinar>
         {/* Header */}
         <div className="text-center mb-14">

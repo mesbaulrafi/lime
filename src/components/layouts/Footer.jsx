@@ -29,24 +29,12 @@ const Footer = () => {
                   Join Us
                 </h6>
                 <ul className="font-poppins text-[13px] md:text-[14px] text-[#939292]">
-                  <Link to={"/"}>
-                    <li className="py-2">Careers</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">E-Bike</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">E-Scooter</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Sustainability</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Innovation</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Safety</li>
-                  </Link>
+                  <li className="py-2"><Link to="/">Careers</Link></li>
+                  <li className="py-2"><Link to="/">E-Bike</Link></li>
+                  <li className="py-2"><Link to="/">E-Scooter</Link></li>
+                  <li className="py-2"><Link to="/">Sustainability</Link></li>
+                  <li className="py-2"><Link to="/">Innovation</Link></li>
+                  <li className="py-2"><Link to="/">Safety</Link></li>
                 </ul>
               </div>
 
@@ -56,18 +44,10 @@ const Footer = () => {
                   About
                 </h6>
                 <ul className="font-poppins text-[13px] md:text-[14px] text-[#939292]">
-                  <Link to={"/"}>
-                    <li className="py-2">Community</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Lime Times Blog</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Press</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Partners</li>
-                  </Link>
+                  <li className="py-2"><Link to="/">Community</Link></li>
+                  <li className="py-2"><Link to="/">Lime Times Blog</Link></li>
+                  <li className="py-2"><Link to="/">Press</Link></li>
+                  <li className="py-2"><Link to="/">Partners</Link></li>
                 </ul>
               </div>
 
@@ -77,24 +57,12 @@ const Footer = () => {
                   Programs
                 </h6>
                 <ul className="font-poppins text-[13px] md:text-[14px] text-[#939292]">
-                  <Link to={"/"}>
-                    <li className="py-2">Advertise</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Lime Access</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Lime Hero</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Lime Assist</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Insurance</li>
-                  </Link>
-                  <Link to={"/"}>
-                    <li className="py-2">Our Cities</li>
-                  </Link>
+                  <li className="py-2"><Link to="/">Advertise</Link></li>
+                  <li className="py-2"><Link to="/">Lime Access</Link></li>
+                  <li className="py-2"><Link to="/">Lime Hero</Link></li>
+                  <li className="py-2"><Link to="/">Lime Assist</Link></li>
+                  <li className="py-2"><Link to="/">Insurance</Link></li>
+                  <li className="py-2"><Link to="/">Our Cities</Link></li>
                 </ul>
               </div>
             </div>

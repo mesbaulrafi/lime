@@ -4,22 +4,24 @@ import Images from '../Images'
 import Logo from '/src/assets/logo.png'
 import UsFlag from '/src/assets/usFlag.png'
 import Button from '../Button'
-import { Link } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { IoMdMenu, IoMdClose } from "react-icons/io"
 
 const navLinks = [
   { label: "Home", path: "/" },
   { label: "About us", path: "/about" },
-  { label: "Why Lime", path: "/why-lime" },
-  { label: "Vehicles", path: "/vehicles" },
+  { label: "Why Lime", path: "#why-lime" },
+  { label: "Vehicles", path: "#vehicles" },
   { label: "Advertise", path: "/advertise" },
-  { label: "Blog", path: "#blog" }, // এখানে #blog দেওয়া হয়েছে
+  { label: "Blog", path: "#blog" },
   { label: "Help", path: "/help" },
 ]
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const navigate = useNavigate()
+  const location = useLocation()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -33,11 +35,15 @@ const Header = () => {
   const handleScrollToSection = (e, path) => {
     if (path.startsWith('#')) {
       e.preventDefault()
+      setMenuOpen(false)
+      if (location.pathname !== '/') {
+        navigate(`/${path}`)
+        return
+      }
       const element = document.querySelector(path)
       if (element) {
         element.scrollIntoView({ behavior: 'smooth' })
       }
-      setMenuOpen(false)
     }
   }
 
@@ -80,9 +86,9 @@ const Header = () => {
 
           {/* Desktop Button */}
           <div className='hidden lg:block'>
-            <Link to="/download">
+            <a href="#download" onClick={(e) => handleScrollToSection(e, '#download')}>
               <Button btnText="Download App" />
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Hamburger */}
@@ -122,9 +128,9 @@ const Header = () => {
                 </li>
               ))}
             </ul>
-            <Link to="/download" onClick={() => setMenuOpen(false)}>
+            <a href="#download" onClick={(e) => handleScrollToSection(e, '#download')}>
               <Button className='mt-4 w-full' btnText="Download App" />
-            </Link>
+            </a>
           </div>
         )}
 

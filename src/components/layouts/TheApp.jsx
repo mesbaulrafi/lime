@@ -17,9 +17,9 @@ const TheApp = () => {
             <h3 className='text-[40px] '>How to Lime</h3>
         </div>
         <div className="lg:flex  gap-x-5">
-            <Link><Images className={'pb-5'} imgSrc={AppImg1}/></Link>
-            <Link><Images className={'pb-5'} imgSrc={AppImg2}/></Link>
-            <Link><Images className={'pb-5'} imgSrc={AppImg3}/></Link>
+            <Link to="/#download"><Images className={'pb-5'} imgSrc={AppImg1}/></Link>
+            <Link to="/#download"><Images className={'pb-5'} imgSrc={AppImg2}/></Link>
+            <Link to="/#download"><Images className={'pb-5'} imgSrc={AppImg3}/></Link>
         </div>
     </Conteinar>
    </div>
