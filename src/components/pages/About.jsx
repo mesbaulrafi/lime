@@ -210,13 +210,13 @@ const Team = () => (
             key={member.name}
             className="bg-gray-900 border border-gray-800 rounded-3xl p-8 flex flex-col items-center text-center hover:border-[#00d64f]/40 transition-colors duration-300 group"
           >
-            <div className="w-20 h-20 rounded-full bg-[#]/10 border-2 border-[#00d64f]/30 group-hover:border-[#00d64f] transition-colors flex items-center justify-center mb-5">
+            <div className="w-20 h-20 rounded-full bg-[#00d64f] border-2 border-[#00d64f]/30 group-hover:border-[#00d64f] transition-colors flex items-center justify-center mb-5">
               <span className="text-[#00d64f] font-extrabold text-xl">{member.initials}</span>
             </div>
             <p className="text-white font-bold text-base">{member.name}</p>
             <p className="text-gray-400 text-sm mt-1">{member.role}</p>
           </div>
-        ))}00d64f
+        ))}
       </div>
     </Conteinar>
   </section>

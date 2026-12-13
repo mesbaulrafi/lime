@@ -3,19 +3,22 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import SafetyImg from "../../assets/SAFETY.png";
+import SustainabilityImg from "../../assets/SUSTAINABILITY.png";
+import CommunityImg from "../../assets/community.png";
 
 const core = [
   {
     name: "Safety",
-    images: "/src/assets/SAFETY.png",
+    images: SafetyImg,
   },
   {
     name: "Sustainability",
-    images: "/src/assets/SUSTAINABILITY.png",
+    images: SustainabilityImg,
   },
   {
     name: "Community",
-    images: "/src/assets/community.png",
+    images: CommunityImg,
   },
 ]
 

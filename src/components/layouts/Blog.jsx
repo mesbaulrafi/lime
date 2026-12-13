@@ -1,6 +1,9 @@
 import React from "react";
 import Conteinar from "../Conteinar";
 import Button from "../Button";
+import Blog1Img from "../../assets/blog1.png";
+import Blog2Img from "../../assets/blog2.png";
+import Blog3Img from "../../assets/blog3.png";
 
 const blogPosts = [
   {
@@ -9,7 +12,7 @@ const blogPosts = [
     title: "With Our Industry-Leading Net-Zero Target Validated Our Hard Work Continues",
     author: "Andrew Savage",
     date: "January 16, 2024",
-    image: "/src/assets/blog1.png",
+    image: Blog1Img,
   },
   {
     id: 2,
@@ -17,7 +20,7 @@ const blogPosts = [
     title: "Hero of the Month: Respire",
     author: null,
     date: "January 10, 2024",
-    image: "/src/assets/blog2.png",
+    image: Blog2Img,
   },
   {
     id: 3,
@@ -25,7 +28,7 @@ const blogPosts = [
     title: "Lime Recaps 2023 With Its Annual 'Ride Replay'",
     author: null,
     date: "December 13, 2023",
-    image: "/src/assets/blog3.png",
+    image: Blog3Img,
   },
 ];
 

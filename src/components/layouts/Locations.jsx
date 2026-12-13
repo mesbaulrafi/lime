@@ -3,15 +3,17 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import NewYorkImg from "../../assets/NewYork.png";
+import SanFranciscoImg from "../../assets/SanFrancisco.png";
 
 const cities = [
   {
     name: "New York",
-    image: "/src/assets/NewYork.png",
+    image: NewYorkImg,
   },
   {
     name: "San Francisco",
-    image: "/src/assets/SanFrancisco.png",
+    image: SanFranciscoImg,
   },
   {
     name: "Washington, DC",
