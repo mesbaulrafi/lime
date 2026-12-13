@@ -21,7 +21,7 @@ const core = [
 
 const Principles = () => {
   return (
-    <section className="py-20 px-10 max-w-7xl mx-auto">
+    <section id="why-lime" className="py-20 px-10 max-w-7xl mx-auto scroll-mt-20">
       {/* Heading */}
       <div className="text-center mb-12">
         <h5 className="text-[#22c55e] text-base font-medium tracking-wide mb-2">
