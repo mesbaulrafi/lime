@@ -1,4 +1,4 @@
-import React from "react";
+
 import Container from "../Container";
 import Images from "../Images";
 import FooterLogo from "/src/assets/footerLogo.png";
@@ -17,12 +17,12 @@ const Footer = () => {
           {/* Main Footer Content */}
           <div className="pt-12 md:pt-20 pb-16 md:pb-[130px] flex flex-col md:flex-row md:justify-between gap-10 md:gap-0">
             {/* Footer Logo */}
-            <div className="flex-shrink-0">
+            <div className="shrink-0">
               <Images imgSrc={FooterLogo} />
             </div>
 
             {/* Footer Menu Columns */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:flex md:gap-x-[80px] lg:gap-x-[150px] gap-y-10">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:flex md:gap-x-20 lg:gap-x-[150px] gap-y-10">
               {/* Join Us */}
               <div>
                 <h6 className="font-poppins text-[18px] md:text-[20px] pb-5 md:pb-8">
@@ -68,7 +68,7 @@ const Footer = () => {
             </div>
 
             {/* Location & Social */}
-            <div className="flex-shrink-0">
+            <div className="shrink-0">
               <h6 className="font-poppins text-[18px] md:text-[20px] text-[#939292] pb-6 md:pb-9">
                 Find Location
               </h6>
