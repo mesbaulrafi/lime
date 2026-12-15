@@ -1,4 +1,4 @@
-import React from 'react'
+
 import Container from '../Container'
 import Images from '../Images'
 import Bike1 from '/src/assets/eBike1.png'
